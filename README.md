@@ -20,9 +20,12 @@ tags chaves:
   Full-stack,<br>
   HTML,<br>
   CSS,<br>
-  "JavaScript"<br>
+  JavaScript.<br>
+Qualquer outra tag que não seja as chaves aparece um alert informando que a um Erro ao verificar a existência da tag.
 Abaixo do formulário, temos as seguintes opções: "Descartar" ou "Publicar". Se clicarmos no botão "Publicar", será retornada a mensagem um alerta.
 
 
-<h2>Para desenvolver este projeto</h2>
- utilizamos HTML, CSS, JavaScript e, especificamente em JavaScript, aplicamos promises, async-await, try-catch e set-timeout. Praticamos diferentes funções, variáveis e seletores de HTML.
+<h3>Para desenvolver este projeto utilizamos </h3>
+ HTML,<br>
+ CSS,<br>
+ JavaScript e especificamente em JavaScript, aplicamos promises, async-await, try-catch e set-timeout. Praticamos diferentes funções, variáveis e seletores de HTML.
